@@ -1,6 +1,6 @@
-# AI Game Lab
+# Personal Projects
 
-Personal projects exploring computer science through game AI — starting with traditional algorithms (minimax, A*, state machines) and working toward machine learning and reinforcement learning.
+Personal projects exploring computer science — currently focused on game AI, from traditional algorithms (minimax, A*, state machines) toward machine learning and reinforcement learning.
 
 ## Projects
 
